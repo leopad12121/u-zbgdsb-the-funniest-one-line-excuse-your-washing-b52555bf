@@ -4,11 +4,12 @@
 [![rank](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf/leopad12121/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf/rank.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf)
 [![reward](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf/leopad12121/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf/reward.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf)
 
-A make.fun entry: one first-person line, 160 characters or fewer, in which a
-caught washing machine excuses itself for eating one sock — not with a generic
-lost-sock joke, but with a hostage, a neglected filter, and 12,847 loads of
-accumulated resentment. Eight candidates were drafted and scored in
-[CANDIDATES.md](CANDIDATES.md); the winner was revised once before shipping.
+A make.fun entry: one first-person line, 160 characters or fewer, spoken by a
+washing machine caught eating a sock. Instead of a generic lost-sock joke,
+the machine pleads pension rights after 11,309 loads, blames a filter nobody
+ever cleaned, and saves its threat for the final words. Eight candidates were
+drafted and scored in [CANDIDATES.md](CANDIDATES.md); the winner was revised
+once before shipping.
 
 ## Run it
 
