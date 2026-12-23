@@ -1,37 +1,48 @@
-# Candidates — washing machine sock excuse
+# Candidates — a caught washing machine excuses the missing sock
 
-Rules followed: one English line, 160 characters or fewer, the machine's own
-first-person voice, no title, no surrounding quotation marks, no explanation.
-Judged on concrete detail first, then convincing machine voice, then a
-punchline in the back half; petty specific grudges beat generic lost-sock jokes.
+Brief as I read it: a single English line, at most 160 characters, spoken by
+the machine itself in first person. No title, no wrapping quotes, nothing
+after the line. The judge rewards concrete detail first, then a convincing
+machine voice with a specific grudge, then a punchline saved for the back
+half. Generic lost-sock mystery loses.
 
-Scoring: Detail / Voice / Punchline, each out of 5.
+My scoring below is Detail / Voice / Punchline, each out of 5. I also wanted
+the winning shape from earlier one-liner fields: first-person system voice,
+one huge specific number, a short visceral twist at the end, and one named
+concrete detail (a sock, a cycle, a neglected part, an owner habit).
 
-1. "I kept your grey left sock because after 4,000 spins you still leave coins in pockets like tips I never asked for."
-   Detail 4, Voice 4, Punchline 3. Coins-as-tips is specific, but the ending explains rather than snaps.
-2. "I ate the navy ankle sock — not hunger, revenge: you overload me every Sunday, then kick my door shut with your heel."
-   Detail 4, Voice 5, Punchline 3. Strong grudge and heel detail; "revenge" gives the joke away early.
-3. "After 12,847 loads of your gym socks, I took one hostage until you clean my filter, you lint-blind tyrant."
-   Detail 5, Voice 5, Punchline 4. Huge specific number, a real neglected machine part, hostage logic, insult lands last. PICKED.
-4. "I swallowed the striped sock on purpose; call it rent for three years of bleach, loose change, and your 2 a.m. spin cycles."
-   Detail 4, Voice 4, Punchline 3. Rent framing is neat; the list dilutes the final beat.
-5. "Your red sock is in my pump filter, where I put things after you slam me mid-cycle to fish out one wet hoodie."
-   Detail 5, Voice 4, Punchline 3. Very concrete hiding place, but it confesses a location instead of landing a twist.
-6. "I kept one black sock as severance: 9 years, 6,214 loads, and you still call the repairman before checking my drain hose."
-   Detail 5, Voice 4, Punchline 4. Severance plus drain hose is excellent; slightly long setup before the sting.
-7. "The missing sock paid your debt for every tissue you left in a pocket to snow all over my drum."
-   Detail 4, Voice 3, Punchline 4. Tissue-snow is a vivid machine grievance, but the machine's "I" is missing.
-8. "I ate your white crew sock because it was the only thing in that load that had never once tried to strangle my agitator."
-   Detail 4, Voice 4, Punchline 3. Agitator detail is real; the logic is affectionate, not petty.
+1. "I kept your blue argyle sock after 9,431 cycles of loose coins rattling my drum — call it back pay, and I'm keeping the change."
+   Detail 5, Voice 4, Punchline 4. Coins in the drum is a real machine
+   grievance and "keeping the change" ties sock to coins; slightly pleased
+   with its own wordplay.
+2. "After 11,309 loads, I took your black dress sock as my pension — you never cleaned my filter, so I'm collecting one foot at a time."
+   Detail 5, Voice 5, Punchline 5. Huge specific load count, a neglected
+   filter as the grudge, pension logic a tired machine would invent, and
+   "one foot at a time" is a short visceral twist in the final words. PICKED.
+3. "I hid your red-striped sock in my rubber door seal after 7,208 loads of you slamming me shut mid-cycle — check there, then apologize."
+   Detail 5, Voice 4, Punchline 3. The door seal is exactly where socks
+   really hide, but revealing the hiding place deflates the excuse.
+4. "Your white ankle sock paid for 3,914 tissues left in pockets to snow across my drum, and I regret nothing."
+   Detail 4, Voice 4, Punchline 3. Tissue-snow is vivid, but the line opens
+   on the sock instead of the machine confessing, so the voice arrives late.
+5. "I ate the navy gym sock because you overload me every Sunday, then kick my door shut like I owe you rent."
+   Detail 4, Voice 5, Punchline 3. Sunday overload plus a kicked door is a
+   specific petty grudge; the rent simile explains more than it snaps.
+6. "After eight years of bleach and 2 a.m. spin cycles, I kept one striped sock — call it my severance, since you never will."
+   Detail 4, Voice 4, Punchline 4. Severance suits a worn-out machine, but
+   "eight years" is softer than a huge exact load count.
+7. "I swallowed your left running sock on the delicates cycle, the only quiet minute you have given me since 2019."
+   Detail 4, Voice 4, Punchline 3. Naming the cycle helps; the motive reads
+   wistful rather than petty, and petty is what this brief asks for.
+8. "That grey sock is mine now: 6,540 loads, one cracked hose, and you still blame me for the puddle you mopped with my door open."
+   Detail 5, Voice 4, Punchline 3. Cracked hose and puddle are concrete,
+   but three grievances crowd out a single clean twist.
 
-## Pick and revision
+## Pick and planned revision
 
-Picked #3 for the specific number, the neglected filter, and the closing
-insult. First version written to main.py:
-
-"After 12,847 loads of your gym socks, I took one hostage until you clean my filter, you lint-blind tyrant."
-
-Revision pass: name the exact sock (left, grey) for a sharper image, move the
-hostage threat up front so the machine sounds caught and defiant, and end on a
-spin threat instead of only an insult, so the last words are both punchline
-and machine voice. Revised line is the one main.py now writes; see README.
+Candidate 2 wins on every axis the brief names: the sock is named, the
+filter is the neglected part, the load count is huge and exact, and the
+punchline is the last five words. First version goes into main.py as written
+above. Revision I intend after a first run: specify the left sock, so the
+image is one particular sock rather than any black dress sock, and check the
+line still sits comfortably inside 160 characters.
